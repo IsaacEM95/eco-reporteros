@@ -1,0 +1,1157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260421000029NDF7KH</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260421000029JZPYE0</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Eco-reporteros en Marbella.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Isaac Encinas Moreno.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje para 3º de Primaria sobre ecosistemas locales y competencia digital.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776717091411</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mo7mjcrf-h2h3rjn7d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrf-h2h3rjn7d</odePageId>
+      <odeBlockId>block-1776375729878-lyg5hnxnn</odeBlockId>
+      <blockName>Eco-reporteros en Marbella</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrf-h2h3rjn7d</odePageId>
+          <odeBlockId>block-1776375729878-lyg5hnxnn</odeBlockId>
+          <odeIdeviceId>idevice-1776375729877-y06iamxka</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776375729877-y06iamxka" title="" href="{{context_path}}/content/resources/mceclip0.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/mceclip0.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776375729877-y06iamxka","img_0":{"img":"{{context_path}}/content/resources/mceclip0.png","thumbnail":"{{context_path}}/content/resources/mceclip0.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo7mjcrh-7g9o2gjuz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Guía Didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrh-7g9o2gjuz</odePageId>
+      <odeBlockId>block-1776376166249-6frcbgshf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrh-7g9o2gjuz</odePageId>
+          <odeBlockId>block-1776376166249-6frcbgshf</odeBlockId>
+          <odeIdeviceId>idevice-1776376166247-39g2dc83q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table style="border-collapse: collapse; width: 100%;" border="1">
+<thead>
+<tr style="background-color: #d1e7dd;">
+<th style="padding: 10px; border: 1px solid #000;">TAREA</th>
+<th style="padding: 10px; border: 1px solid #000;">CRITERIO DE EVALUACIÓN</th>
+<th style="padding: 10px; border: 1px solid #000;">AGRUPAMIENTO</th>
+<th style="padding: 10px; border: 1px solid #000;">TIEMPO</th>
+<th style="padding: 10px; border: 1px solid #000;">HERRAMIENTA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 10px; border: 1px solid #000;"><strong>1. Búsqueda de información sobre las Dunas de Artola.</strong></td>
+<td style="padding: 10px; border: 1px solid #000;">1.1. Buscar, seleccionar y organizar información de forma dirigida.</td>
+<td style="padding: 10px; border: 1px solid #000;">Pequeños grupos (4 alumnos).</td>
+<td style="padding: 10px; border: 1px solid #000;">2 sesiones.</td>
+<td style="padding: 10px; border: 1px solid #000;">Kiddle y Padlet.</td>
+</tr>
+<tr>
+<td style="padding: 10px; border: 1px solid #000;"><strong>2. Creación visual de la guía de flora y fauna local.</strong></td>
+<td style="padding: 10px; border: 1px solid #000;">9.2. Crear contenidos digitales sencillos para organizar la información visual.</td>
+<td style="padding: 10px; border: 1px solid #000;">Trabajo en parejas.</td>
+<td style="padding: 10px; border: 1px solid #000;">3 sesiones.</td>
+<td style="padding: 10px; border: 1px solid #000;">Canva para Educación.</td>
+</tr>
+<tr>
+<td style="padding: 10px; border: 1px solid #000;"><strong>3. Grabación del "Eco-podcast" sobre el litoral.</strong></td>
+<td style="padding: 10px; border: 1px solid #000;">7.1. Comunicar información utilizando diferentes lenguajes y formatos.</td>
+<td style="padding: 10px; border: 1px solid #000;">Pequeños grupos (4 alumnos).</td>
+<td style="padding: 10px; border: 1px solid #000;">2 sesiones.</td>
+<td style="padding: 10px; border: 1px solid #000;">Vocaroo o grabadora Chromebook.</td>
+</tr>
+<tr>
+<td style="padding: 10px; border: 1px solid #000;"><strong>4. Generación y colocación de Códigos QR.</strong></td>
+<td style="padding: 10px; border: 1px solid #000;">9.1. Utilizar recursos digitales resolviendo pequeños problemas técnicos.</td>
+<td style="padding: 10px; border: 1px solid #000;">Gran grupo / Parejas.</td>
+<td style="padding: 10px; border: 1px solid #000;">1 sesión.</td>
+<td style="padding: 10px; border: 1px solid #000;">QR Code Generator.</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776376166247-39g2dc83q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table style=\"border-collapse: collapse; width: 100%;\" border=\"1\">\n<thead>\n<tr style=\"background-color: #d1e7dd;\">\n<th style=\"padding: 10px; border: 1px solid #000;\">TAREA</th>\n<th style=\"padding: 10px; border: 1px solid #000;\">CRITERIO DE EVALUACIÓN</th>\n<th style=\"padding: 10px; border: 1px solid #000;\">AGRUPAMIENTO</th>\n<th style=\"padding: 10px; border: 1px solid #000;\">TIEMPO</th>\n<th style=\"padding: 10px; border: 1px solid #000;\">HERRAMIENTA</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"padding: 10px; border: 1px solid #000;\"><strong>1. Búsqueda de información sobre las Dunas de Artola.</strong></td>\n<td style=\"padding: 10px; border: 1px solid #000;\">1.1. Buscar, seleccionar y organizar información de forma dirigida.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">Pequeños grupos (4 alumnos).</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">2 sesiones.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">Kiddle y Padlet.</td>\n</tr>\n<tr>\n<td style=\"padding: 10px; border: 1px solid #000;\"><strong>2. Creación visual de la guía de flora y fauna local.</strong></td>\n<td style=\"padding: 10px; border: 1px solid #000;\">9.2. Crear contenidos digitales sencillos para organizar la información visual.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">Trabajo en parejas.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">3 sesiones.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">Canva para Educación.</td>\n</tr>\n<tr>\n<td style=\"padding: 10px; border: 1px solid #000;\"><strong>3. Grabación del \"Eco-podcast\" sobre el litoral.</strong></td>\n<td style=\"padding: 10px; border: 1px solid #000;\">7.1. Comunicar información utilizando diferentes lenguajes y formatos.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">Pequeños grupos (4 alumnos).</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">2 sesiones.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">Vocaroo o grabadora Chromebook.</td>\n</tr>\n<tr>\n<td style=\"padding: 10px; border: 1px solid #000;\"><strong>4. Generación y colocación de Códigos QR.</strong></td>\n<td style=\"padding: 10px; border: 1px solid #000;\">9.1. Utilizar recursos digitales resolviendo pequeños problemas técnicos.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">Gran grupo / Parejas.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">1 sesión.</td>\n<td style=\"padding: 10px; border: 1px solid #000;\">QR Code Generator.</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo7mjcri-vftkg6xlz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. ¿Quiénes somos?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. ¿Quiénes somos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. ¿Quiénes somos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcri-vftkg6xlz</odePageId>
+      <odeBlockId>block-1776376670651-gybhuh4wn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcri-vftkg6xlz</odePageId>
+          <odeBlockId>block-1776376670651-gybhuh4wn</odeBlockId>
+          <odeIdeviceId>idevice-1776376670650-34wfjxfag</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Proyecto: Eco-reporteros en Marbella</strong><br /><strong>Una aventura digital por la biodiversidad local</strong></p>
+<p><strong>1. Presentación y Contexto</strong><br />Este proyecto surge en el CEIP José Banús para el alumnado de 3º de Educación Primaria. Nuestro objetivo es transformar a los estudiantes de consumidores pasivos de información en creadores de contenido digital con una fuerte conciencia ecológica sobre su entorno más cercano.</p>
+<p>Materias: Conocimiento del Medio (Globalizada con Lengua y Plástica).<br />Temporalización: 20 sesiones (distribuidas en 5 semanas).</p>
+<p><br /><strong>2. ¿Qué vamos a aprender?</strong><br />A través de la investigación de los ecosistemas de Marbella (Dunas de Artola, Sierra Blanca y el litoral), trabajaremos:</p>
+<p>La identificación de seres vivos (bióticos) y elementos inertes (abióticos).<br />La comprensión de las relaciones tróficas y el ciclo del agua.<br />La creación de productos comunicativos: Eco-podcasts y guías con códigos QR.<br />El uso ético y seguro de herramientas TIC (Canva, Padlet, Buscadores seguros).</p>
+<p><br /><strong>3. Justificación Pedagógica</strong><br />Esta propuesta no es solo una actividad de ciencias, es una estrategia de Transformación Digital:</p>
+<p>Gestión de la incertidumbre: La planificación es flexible y se ajusta al progreso real del grupo.<br />Inclusión y DUA: El proyecto es altamente visual y manipulativo, diseñado específicamente para atender a la diversidad de nuestra aula (incluyendo alumnado con NEAE).<br />Conexión con el entorno: Fomentamos el compromiso con los ODS 14 (Vida submarina) y 15 (Vida de ecosistemas terrestres) de la Agenda 2030, vinculándolos directamente con nuestra localidad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776376670650-34wfjxfag","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Proyecto: Eco-reporteros en Marbella</strong><br /><strong>Una aventura digital por la biodiversidad local</strong></p>\n<p><strong>1. Presentación y Contexto</strong><br />Este proyecto surge en el CEIP José Banús para el alumnado de 3º de Educación Primaria. Nuestro objetivo es transformar a los estudiantes de consumidores pasivos de información en creadores de contenido digital con una fuerte conciencia ecológica sobre su entorno más cercano.</p>\n<p>Materias: Conocimiento del Medio (Globalizada con Lengua y Plástica).<br />Temporalización: 20 sesiones (distribuidas en 5 semanas).</p>\n<p><br /><strong>2. ¿Qué vamos a aprender?</strong><br />A través de la investigación de los ecosistemas de Marbella (Dunas de Artola, Sierra Blanca y el litoral), trabajaremos:</p>\n<p>La identificación de seres vivos (bióticos) y elementos inertes (abióticos).<br />La comprensión de las relaciones tróficas y el ciclo del agua.<br />La creación de productos comunicativos: Eco-podcasts y guías con códigos QR.<br />El uso ético y seguro de herramientas TIC (Canva, Padlet, Buscadores seguros).</p>\n<p><br /><strong>3. Justificación Pedagógica</strong><br />Esta propuesta no es solo una actividad de ciencias, es una estrategia de Transformación Digital:</p>\n<p>Gestión de la incertidumbre: La planificación es flexible y se ajusta al progreso real del grupo.<br />Inclusión y DUA: El proyecto es altamente visual y manipulativo, diseñado específicamente para atender a la diversidad de nuestra aula (incluyendo alumnado con NEAE).<br />Conexión con el entorno: Fomentamos el compromiso con los ODS 14 (Vida submarina) y 15 (Vida de ecosistemas terrestres) de la Agenda 2030, vinculándolos directamente con nuestra localidad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo7mjcrj-joafp9r87</odePageId>
+  <odeParentPageId>page-mo7mjcri-vftkg6xlz</odeParentPageId>
+  <pageName>3.1. Navegamos seguros y protegidos</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3.1. Navegamos seguros y protegidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3.1. Navegamos seguros y protegidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrj-joafp9r87</odePageId>
+      <odeBlockId>block-1776377237168-bqkk4rby7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrj-joafp9r87</odePageId>
+          <odeBlockId>block-1776377237168-bqkk4rby7</odeBlockId>
+          <odeIdeviceId>idevice-1776377237166-k2r3b4nod</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Seguridad y Protección de Datos en nuestro Proyecto</strong><br /><strong>Aprendemos a ser eco-reporteros responsables en la red.</strong></p>
+<p>En nuestro proyecto "Eco-reporteros en Marbella", vamos a utilizar herramientas digitales para crear y compartir. Por eso, es fundamental que conozcamos cómo proteger nuestra identidad y respetar la de los demás.</p>
+<p><strong>1. Nuestra Identidad Digital</strong><br />Como reporteros, vamos a publicar trabajos, pero siempre lo haremos de forma segura:</p>
+<p>Privacidad: Nunca publicaremos vuestros apellidos completos, direcciones o números de teléfono en los productos finales (guías o podcasts).<br />Contraseñas: No compartiremos nuestras claves de acceso a las tablets o a Canva con nadie más que con el profesor.<br />Imagen personal: Si grabamos un vídeo o hacemos una foto donde salgan compañeros, siempre pediremos permiso primero y nos aseguraremos de que sea solo para uso escolar.</p>
+<p><br /><strong>2. Derechos de Autor y Licencias</strong><br />Un buen reportero respeta el trabajo de los demás:</p>
+<p>Imágenes libres: Usaremos buscadores seguros (Kiddle) y bancos de imágenes gratuitos (Pixabay) que nos permiten usar fotos sin "robar" el trabajo de otros fotógrafos.<br />Citar fuentes: Si sacamos información de una web sobre las Dunas de Artola, diremos de qué página la hemos sacado.</p>
+<p><br /><strong>3. Netiqueta: Respeto en la Red</strong><br />Cuando usemos herramientas colaborativas como el Padlet de clase:</p>
+<p>Escribiremos con respeto y educación.<br />Ayudaremos a los compañeros que tengan problemas técnicos.<br />Haremos críticas constructivas sobre los trabajos de los demás.</p>
+<p><br /><strong>4. Garantía de Derechos Digitales (LO 3/2018)</strong><br />Este proyecto cumple con la normativa vigente. Tenéis derecho a:</p>
+<p>- Protección de vuestra intimidad en el entorno escolar.<br />- Formación en el uso seguro de internet (que es lo que estamos haciendo ahora).<br />- Uso responsable de los dispositivos del centro.</p>
+<p></p>
+<p></p>
+<p></p>
+<p>  <img src="{{context_path}}/content/resources/aprendizaje-entretenimiento-infantil-ilustracion-vectorial-personajes-dibujos-animados-educacion-medios-comunicacion_1287271-124680.avif" width="740" height="740" alt="detective" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776377237166-k2r3b4nod","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Seguridad y Protección de Datos en nuestro Proyecto</strong><br /><strong>Aprendemos a ser eco-reporteros responsables en la red.</strong></p>\n<p>En nuestro proyecto \"Eco-reporteros en Marbella\", vamos a utilizar herramientas digitales para crear y compartir. Por eso, es fundamental que conozcamos cómo proteger nuestra identidad y respetar la de los demás.</p>\n<p><strong>1. Nuestra Identidad Digital</strong><br />Como reporteros, vamos a publicar trabajos, pero siempre lo haremos de forma segura:</p>\n<p>Privacidad: Nunca publicaremos vuestros apellidos completos, direcciones o números de teléfono en los productos finales (guías o podcasts).<br />Contraseñas: No compartiremos nuestras claves de acceso a las tablets o a Canva con nadie más que con el profesor.<br />Imagen personal: Si grabamos un vídeo o hacemos una foto donde salgan compañeros, siempre pediremos permiso primero y nos aseguraremos de que sea solo para uso escolar.</p>\n<p><br /><strong>2. Derechos de Autor y Licencias</strong><br />Un buen reportero respeta el trabajo de los demás:</p>\n<p>Imágenes libres: Usaremos buscadores seguros (Kiddle) y bancos de imágenes gratuitos (Pixabay) que nos permiten usar fotos sin \"robar\" el trabajo de otros fotógrafos.<br />Citar fuentes: Si sacamos información de una web sobre las Dunas de Artola, diremos de qué página la hemos sacado.</p>\n<p><br /><strong>3. Netiqueta: Respeto en la Red</strong><br />Cuando usemos herramientas colaborativas como el Padlet de clase:</p>\n<p>Escribiremos con respeto y educación.<br />Ayudaremos a los compañeros que tengan problemas técnicos.<br />Haremos críticas constructivas sobre los trabajos de los demás.</p>\n<p><br /><strong>4. Garantía de Derechos Digitales (LO 3/2018)</strong><br />Este proyecto cumple con la normativa vigente. Tenéis derecho a:</p>\n<p>- Protección de vuestra intimidad en el entorno escolar.<br />- Formación en el uso seguro de internet (que es lo que estamos haciendo ahora).<br />- Uso responsable de los dispositivos del centro.</p>\n<p></p>\n<p></p>\n<p></p>\n<p>  <img src=\"{{context_path}}/content/resources/aprendizaje-entretenimiento-infantil-ilustracion-vectorial-personajes-dibujos-animados-educacion-medios-comunicacion_1287271-124680.avif\" width=\"740\" height=\"740\" alt=\"detective\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo7mjcrk-pvwu76nzk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Misión: ¿Qué vamos a crear?</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Misión: ¿Qué vamos a crear?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Misión: ¿Qué vamos a crear?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Misión: ¿Qué vamos a crear?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrk-pvwu76nzk</odePageId>
+      <odeBlockId>block-1776378008501-10v4kugu7</odeBlockId>
+      <blockName>El reto final de los Eco-reporteros</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrk-pvwu76nzk</odePageId>
+          <odeBlockId>block-1776378008501-10v4kugu7</odeBlockId>
+          <odeIdeviceId>idevice-1776378008499-hoxuzm4v1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante estas 5 semanas no vamos a usar exámenes tradicionales para demostrar lo que hemos aprendido sobre los ecosistemas de Marbella. En su lugar, ¡nos vamos a convertir en verdaderos creadores de contenido digital!</p>
+<p>Al finalizar nuestro proyecto, habremos elaborado dos grandes productos finales que expondremos a todo el colegio:</p>
+<p><strong>1. La Guía Digital Interactiva (Flora y Fauna local)</strong><br />Investigaremos sobre los seres bióticos y abióticos de nuestro entorno (las Dunas de Artola, Sierra Blanca y el litoral) y crearemos una guía visual.</p>
+<ul>
+<li><strong>¿Cómo lo haremos?</strong> Usaremos plantillas de <strong>Canva para Educación</strong> para diseñar infografías y fichas muy visuales.</li>
+<li><strong>El toque tecnológico:</strong> generaremos <strong>Códigos QR</strong> para cada una de las fichas. Las imprimiremos y las colocaremos por los pasillos del colegio para crear una exposición interactiva. ¡Cualquier alumno o profesor podrá escanear nuestro código con una tablet y aprender sobre la biodiversidad de Marbella!</li>
+</ul>
+<p><br /><strong>2. El "Eco-Podcast" para salvar nuestro litoral </strong><br />Como buenos reporteros, no solo informaremos, sino que también intentaremos concienciar a nuestra comunidad.</p>
+<ul>
+<li><strong>¿Qué haremos?</strong> Escribiremos guiones de radio sobre la importancia de cuidar nuestras playas y dunas (evitando tirar plásticos, respetando la flora, etc.).</li>
+<li><strong>¿Cómo lo grabaremos?</strong> Trabajaremos en pequeños grupos usando grabadoras de voz digitales o la herramienta web <strong>Vocaroo </strong>desde nuestros Chromebooks. Estos audios también se enlazarán a nuestra exposición mediante los códigos QR.<br /></li>
+</ul>
+<p><br /></p>
+<p><strong>¿Por qué hacemos esto?</strong></p>
+<p>Este reto está diseñado para que todos y todas podáis participar y brillar, independientemente de cómo aprendáis mejor (aplicando el Diseño Universal para el Aprendizaje - DUA). Al crear guías y podcasts, no solo aprendemos Ciencias (Conocimiento del Medio), sino que también mejoramos nuestra expresión oral, nuestra creatividad y, lo más importante, nuestra <strong>Competencia Digital</strong>.</p>
+<p>¡Es hora de pasar a la acción, Eco-reporteros!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776378008499-hoxuzm4v1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante estas 5 semanas no vamos a usar exámenes tradicionales para demostrar lo que hemos aprendido sobre los ecosistemas de Marbella. En su lugar, ¡nos vamos a convertir en verdaderos creadores de contenido digital!</p>\n<p>Al finalizar nuestro proyecto, habremos elaborado dos grandes productos finales que expondremos a todo el colegio:</p>\n<p><strong>1. La Guía Digital Interactiva (Flora y Fauna local)</strong><br />Investigaremos sobre los seres bióticos y abióticos de nuestro entorno (las Dunas de Artola, Sierra Blanca y el litoral) y crearemos una guía visual.</p>\n<ul>\n<li><strong>¿Cómo lo haremos?</strong> Usaremos plantillas de <strong>Canva para Educación</strong> para diseñar infografías y fichas muy visuales.</li>\n<li><strong>El toque tecnológico:</strong> generaremos <strong>Códigos QR</strong> para cada una de las fichas. Las imprimiremos y las colocaremos por los pasillos del colegio para crear una exposición interactiva. ¡Cualquier alumno o profesor podrá escanear nuestro código con una tablet y aprender sobre la biodiversidad de Marbella!</li>\n</ul>\n<p><br /><strong>2. El \"Eco-Podcast\" para salvar nuestro litoral </strong><br />Como buenos reporteros, no solo informaremos, sino que también intentaremos concienciar a nuestra comunidad.</p>\n<ul>\n<li><strong>¿Qué haremos?</strong> Escribiremos guiones de radio sobre la importancia de cuidar nuestras playas y dunas (evitando tirar plásticos, respetando la flora, etc.).</li>\n<li><strong>¿Cómo lo grabaremos?</strong> Trabajaremos en pequeños grupos usando grabadoras de voz digitales o la herramienta web <strong>Vocaroo </strong>desde nuestros Chromebooks. Estos audios también se enlazarán a nuestra exposición mediante los códigos QR.<br /></li>\n</ul>\n<p><br /></p>\n<p><strong>¿Por qué hacemos esto?</strong></p>\n<p>Este reto está diseñado para que todos y todas podáis participar y brillar, independientemente de cómo aprendáis mejor (aplicando el Diseño Universal para el Aprendizaje - DUA). Al crear guías y podcasts, no solo aprendemos Ciencias (Conocimiento del Medio), sino que también mejoramos nuestra expresión oral, nuestra creatividad y, lo más importante, nuestra <strong>Competencia Digital</strong>.</p>\n<p>¡Es hora de pasar a la acción, Eco-reporteros!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo7mjcrl-4eoeq90q3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Investigación (Curación)</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Investigación (Curación)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Investigación (Curación)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrl-4eoeq90q3</odePageId>
+      <odeBlockId>block-1776695874130-2dgz55ik9</odeBlockId>
+      <blockName>5.1. Recursos para almunado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrl-4eoeq90q3</odePageId>
+          <odeBlockId>block-1776695874130-2dgz55ik9</odeBlockId>
+          <odeIdeviceId>idevice-1776695874129-fvro2l1q5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí tenéis nuestro muro de investigación. Haced clic en el símbolo '+' para añadir vuestros descubrimientos sobre los ecosistemas de Marbella.</p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/mzhmqxu6itz2szi6" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776695874129-fvro2l1q5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí tenéis nuestro muro de investigación. Haced clic en el símbolo '+' para añadir vuestros descubrimientos sobre los ecosistemas de Marbella.</p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/mzhmqxu6itz2szi6\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrl-4eoeq90q3</odePageId>
+      <odeBlockId>block-1776717821632-kum117jtm</odeBlockId>
+      <blockName>5.2. Panel de Recursos para el Docente (Symbaloo)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrl-4eoeq90q3</odePageId>
+          <odeBlockId>block-1776717821632-kum117jtm</odeBlockId>
+          <odeIdeviceId>idevice-1776717821629-lr6jmy6cy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para facilitar la labor de otros compañeros o para mi propia gestión en el aula, he recopilado en este panel de <strong>Symbaloo</strong> los enlaces directos a las fuentes oficiales, vídeos de apoyo y herramientas de diseño que utilizaremos durante el proyecto.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAB5KG2V0AA42AShU-AQ==" title="Haz clic en la imagen para acceder a mi panel de recursos para docentes en Symbaloo"><img src="{{context_path}}/content/resources/symbaloo.png" title="Tablero Symbaloo" width="1920" height="1080" alt="Tablero Symbaloo" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776717821629-lr6jmy6cy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para facilitar la labor de otros compañeros o para mi propia gestión en el aula, he recopilado en este panel de <strong>Symbaloo</strong> los enlaces directos a las fuentes oficiales, vídeos de apoyo y herramientas de diseño que utilizaremos durante el proyecto.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAB5KG2V0AA42AShU-AQ==\" title=\"Haz clic en la imagen para acceder a mi panel de recursos para docentes en Symbaloo\"><img src=\"{{context_path}}/content/resources/symbaloo.png\" title=\"Tablero Symbaloo\" width=\"1920\" height=\"1080\" alt=\"Tablero Symbaloo\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo7mjcrl-36abw50tk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Hoja de Ruta</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Hoja de Ruta</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Hoja de Ruta</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrl-36abw50tk</odePageId>
+      <odeBlockId>block-1776696679276-p0hbbz1b6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrl-36abw50tk</odePageId>
+          <odeBlockId>block-1776696679276-p0hbbz1b6</odeBlockId>
+          <odeIdeviceId>idevice-1776696679274-jbahgqh0e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para ser unos buenos eco-reporteros, debemos seguir nuestro mapa de aventura. Aquí tienes las etapas que vamos a recorrer durante estas 5 semanas:</p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" title="Para ser unos buenos eco-reporteros, debemos seguir nuestro mapa de aventura. Aquí tienes las etapas que vamos a recorrer durante estas 5 semanas:" width="1408" height="768" alt="Para ser unos buenos eco-reporteros, debemos seguir nuestro mapa de aventura. Aquí tienes las etapas que vamos a recorrer durante estas 5 semanas:" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776696679274-jbahgqh0e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para ser unos buenos eco-reporteros, debemos seguir nuestro mapa de aventura. Aquí tienes las etapas que vamos a recorrer durante estas 5 semanas:</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" title=\"Para ser unos buenos eco-reporteros, debemos seguir nuestro mapa de aventura. Aquí tienes las etapas que vamos a recorrer durante estas 5 semanas:\" width=\"1408\" height=\"768\" alt=\"Para ser unos buenos eco-reporteros, debemos seguir nuestro mapa de aventura. Aquí tienes las etapas que vamos a recorrer durante estas 5 semanas:\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo7mjcrm-69m2iw4kp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. ¿Cómo me van a evaluar?</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. ¿Cómo me van a evaluar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. ¿Cómo me van a evaluar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrm-69m2iw4kp</odePageId>
+      <odeBlockId>block-1776696847223-0u7mnx676</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrm-69m2iw4kp</odePageId>
+          <odeBlockId>block-1776696847223-0u7mnx676</odeBlockId>
+          <odeIdeviceId>idevice-1776696847221-hxpflz65e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto, todos sabremos qué estamos haciendo bien y qué podemos mejorar. Para ello, usaremos tres herramientas especiales:</p>
+<p><strong>1. Nuestra Diana de Equipo:</strong> al final de cada semana, rellenaremos juntos esta diana para ver cómo estamos trabajando en grupo. ¡Intentaremos llegar siempre al círculo exterior!</p>
+<p><img src="{{context_path}}/content/resources/Gemini_Generated_Image_m3ae7qm3ae7qm3ae.png" width="1408" height="768" alt="Diana de evaluación" /></p>
+<p><strong>2. La Rúbrica de la Guía Digital:</strong> con esta tabla sabréis exactamente qué puntos debe tener vuestra guía en Canva para ser excelente.</p>
+<p><img src="{{context_path}}/content/resources/Gemini_Generated_Image_m3ae7qm3ae7qm3ae (1).png" title="Rúbrica" width="1408" height="768" alt="Rúbrica de ev." /></p>
+<p></p>
+<p><strong>3. Cuestionario Final:</strong> al terminar, haremos un pequeño formulario digital para que me contéis qué ha sido lo más difícil y qué es lo que más os ha gustado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776696847221-hxpflz65e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto, todos sabremos qué estamos haciendo bien y qué podemos mejorar. Para ello, usaremos tres herramientas especiales:</p>\n<p><strong>1. Nuestra Diana de Equipo:</strong> al final de cada semana, rellenaremos juntos esta diana para ver cómo estamos trabajando en grupo. ¡Intentaremos llegar siempre al círculo exterior!</p>\n<p><img src=\"{{context_path}}/content/resources/Gemini_Generated_Image_m3ae7qm3ae7qm3ae.png\" width=\"1408\" height=\"768\" alt=\"Diana de evaluación\" /></p>\n<p><strong>2. La Rúbrica de la Guía Digital:</strong> con esta tabla sabréis exactamente qué puntos debe tener vuestra guía en Canva para ser excelente.</p>\n<p><img src=\"{{context_path}}/content/resources/Gemini_Generated_Image_m3ae7qm3ae7qm3ae (1).png\" title=\"Rúbrica\" width=\"1408\" height=\"768\" alt=\"Rúbrica de ev.\" /></p>\n<p></p>\n<p><strong>3. Cuestionario Final:</strong> al terminar, haremos un pequeño formulario digital para que me contéis qué ha sido lo más difícil y qué es lo que más os ha gustado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo7mjcrm-wut1uprqg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrm-wut1uprqg</odePageId>
+      <odeBlockId>block-1776713128902-utox0lm1y</odeBlockId>
+      <blockName>Créditos del Proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrm-wut1uprqg</odePageId>
+          <odeBlockId>block-1776713128902-utox0lm1y</odeBlockId>
+          <odeIdeviceId>idevice-1776713128901-dhweuozsl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong>Título del Proyecto:</strong> Eco-reporteros en Marbella.</li>
+<li><strong>Autor:</strong> Isaac Encinas Moreno.</li>
+<li><strong>Institución:</strong> CEIP José Banús (Marbella).</li>
+<li><strong>Nivel Educativo:</strong> 3º de Educación Primaria.</li>
+<li><strong>Licencia:</strong> Este recurso se publica bajo una licencia Creative Commons Atribución-CompartirIgual 4.0.</li>
+<li><strong>Fuentes de imágenes:</strong> Imágenes de creación propia generadas para el proyecto e imágenes libres de derechos de Pixabay y Flaticon.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776713128901-dhweuozsl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong>Título del Proyecto:</strong> Eco-reporteros en Marbella.</li>\n<li><strong>Autor:</strong> Isaac Encinas Moreno.</li>\n<li><strong>Institución:</strong> CEIP José Banús (Marbella).</li>\n<li><strong>Nivel Educativo:</strong> 3º de Educación Primaria.</li>\n<li><strong>Licencia:</strong> Este recurso se publica bajo una licencia Creative Commons Atribución-CompartirIgual 4.0.</li>\n<li><strong>Fuentes de imágenes:</strong> Imágenes de creación propia generadas para el proyecto e imágenes libres de derechos de Pixabay y Flaticon.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo7mjcrm-wut1uprqg</odePageId>
+      <odeBlockId>block-1776713377844-d0f6fxzig</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo7mjcrm-wut1uprqg</odePageId>
+          <odeBlockId>block-1776713377844-d0f6fxzig</odeBlockId>
+          <odeIdeviceId>idevice-1776713377843-qvi14vg7p</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Eco-reporteros en Marbella.</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Situación de Aprendizaje para 3º de Primaria sobre ecosistemas locales y competencia digital.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Isaac Encinas Moreno.</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - non commercial - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
