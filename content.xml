@@ -10,11 +10,11 @@
 <odeResources>
   <odeResource>
     <key>odeId</key>
-    <value>20260421000029NDF7KH</value>
+    <value>20260421004410TDDHXB</value>
   </odeResource>
   <odeResource>
     <key>odeVersionId</key>
-    <value>20260421000029JZPYE0</value>
+    <value>20260421004410U0LU1S</value>
   </odeResource>
   <odeResource>
     <key>exe_version</key>
@@ -126,7 +126,7 @@
   <odePagStructures>
     <odePagStructure>
       <odePageId>page-mo7mjcrf-h2h3rjn7d</odePageId>
-      <odeBlockId>block-1776375729878-lyg5hnxnn</odeBlockId>
+      <odeBlockId>block-1776724815191-gz05g5tjs</odeBlockId>
       <blockName>Eco-reporteros en Marbella</blockName>
       <iconName></iconName>
       <odePagStructureOrder>0</odePagStructureOrder>
@@ -155,7 +155,56 @@
       <odeComponents>
         <odeComponent>
           <odePageId>page-mo7mjcrf-h2h3rjn7d</odePageId>
-          <odeBlockId>block-1776375729878-lyg5hnxnn</odeBlockId>
+          <odeBlockId>block-1776724815191-gz05g5tjs</odeBlockId>
+          <odeIdeviceId>idevice-1776724815189-sfae30vl5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¡Bienvenidos y bienvenidas a vuestra nueva aventura! 🌍🎤</strong><br />¿Alguna vez os habéis preguntado cómo podéis ayudar a cambiar el mundo desde vuestra propia clase? Nuestro planeta se enfrenta a grandes retos y necesita voces valientes que cuenten lo que está pasando y propongan soluciones.</p>
+<p>¡Ha llegado el momento de pasar a la acción! Os doy la bienvenida oficial al proyecto <strong>Eco-Reporteros</strong>.</p>
+<p>🎯 <strong>Nuestra Gran Misión</strong><br />Durante las próximas semanas, dejaréis de ser simples estudiantes para convertiros en auténticos <strong>periodistas de investigación</strong>.</p>
+<p>Vuestra misión final será investigar a fondo un problema medioambiental real de nuestro entorno, contrastar la información para huir de las noticias falsas y diseñar un gran <strong>Eco-Reportaje Digital</strong> (usando Canva) para concienciar a toda nuestra comunidad educativa. ¡Vuestro trabajo será la chispa que encienda el cambio!</p>
+<p>🗺️<strong> ¿Cómo vamos a lograrlo?</strong><br />No os preocupéis, no estaréis solos en esta redacción periodística. He diseñado esta página web como vuestro "Cuartel General". Utilizad el menú de la izquierda para navegar por las diferentes secciones:</p>
+<ul>
+<li><strong>Navegamos seguros:</strong> antes de investigar, repasaremos cómo proteger nuestros datos y ser ciudadanos digitales responsables.</li>
+<li><strong>Investigación (Curación):</strong> Aquí encontraréis nuestro muro colaborativo (Padlet) lleno de fuentes fiables para documentar vuestro reportaje.</li>
+<li><strong>Hoja de Ruta:</strong> un mapa paso a paso para que sepáis exactamente qué toca hacer en cada sesión.</li>
+<li><strong style="font-size: 19.2px;">¿Cómo me van a evaluar?:</strong><span style="font-size: 19.2px;"> Las reglas del juego claras desde el primer día. Aquí tenéis las rúbricas y la diana de autoevaluación para que sepáis cómo conseguir la máxima nota.</span></li>
+</ul>
+<p>Preparad vuestros pases de prensa, abrid vuestras libretas digitales y... <strong>¡qué comience la investigación!</strong> 🚀</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776724815189-sfae30vl5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¡Bienvenidos y bienvenidas a vuestra nueva aventura! 🌍🎤</strong><br />¿Alguna vez os habéis preguntado cómo podéis ayudar a cambiar el mundo desde vuestra propia clase? Nuestro planeta se enfrenta a grandes retos y necesita voces valientes que cuenten lo que está pasando y propongan soluciones.</p>\n<p>¡Ha llegado el momento de pasar a la acción! Os doy la bienvenida oficial al proyecto <strong>Eco-Reporteros</strong>.</p>\n<p>🎯 <strong>Nuestra Gran Misión</strong><br />Durante las próximas semanas, dejaréis de ser simples estudiantes para convertiros en auténticos <strong>periodistas de investigación</strong>.</p>\n<p>Vuestra misión final será investigar a fondo un problema medioambiental real de nuestro entorno, contrastar la información para huir de las noticias falsas y diseñar un gran <strong>Eco-Reportaje Digital</strong> (usando Canva) para concienciar a toda nuestra comunidad educativa. ¡Vuestro trabajo será la chispa que encienda el cambio!</p>\n<p>🗺️<strong> ¿Cómo vamos a lograrlo?</strong><br />No os preocupéis, no estaréis solos en esta redacción periodística. He diseñado esta página web como vuestro \"Cuartel General\". Utilizad el menú de la izquierda para navegar por las diferentes secciones:</p>\n<ul>\n<li><strong>Navegamos seguros:</strong> antes de investigar, repasaremos cómo proteger nuestros datos y ser ciudadanos digitales responsables.</li>\n<li><strong>Investigación (Curación):</strong> Aquí encontraréis nuestro muro colaborativo (Padlet) lleno de fuentes fiables para documentar vuestro reportaje.</li>\n<li><strong>Hoja de Ruta:</strong> un mapa paso a paso para que sepáis exactamente qué toca hacer en cada sesión.</li>\n<li><strong style=\"font-size: 19.2px;\">¿Cómo me van a evaluar?:</strong><span style=\"font-size: 19.2px;\"> Las reglas del juego claras desde el primer día. Aquí tenéis las rúbricas y la diana de autoevaluación para que sepáis cómo conseguir la máxima nota.</span></li>\n</ul>\n<p>Preparad vuestros pases de prensa, abrid vuestras libretas digitales y... <strong>¡qué comience la investigación!</strong> 🚀</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776724721479-1uuo6kt7j</odePageId>
+  <odeParentPageId>page-mo7mjcrf-h2h3rjn7d</odeParentPageId>
+  <pageName>Hoja de ruta</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hoja de ruta</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776724721479-1uuo6kt7j</odePageId>
+      <odeBlockId>block-1776724737603-c4i3nzu68</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776724721479-1uuo6kt7j</odePageId>
+          <odeBlockId>block-1776724737603-c4i3nzu68</odeBlockId>
           <odeIdeviceId>idevice-1776375729877-y06iamxka</odeIdeviceId>
           <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
           <htmlView><![CDATA[<!-- Idevice Example template start -->
